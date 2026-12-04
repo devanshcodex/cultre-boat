@@ -36,7 +36,7 @@ The website also features **Ride**, an AI-powered conversational assistant integ
 ## 📸 Website Screenshots
 
 ### 🏠 Homepage
-
+https://github.com/devanshcodex/cultre-boat/blob/main/screenshots/about.png?raw=true
 
 
 ### 👥 About Us
