@@ -1,0 +1,27 @@
+# Netlify settings. Static site in /public, one serverless function for Ride.
+
+[build]
+  publish = "public"          # no build step needed
+
+[functions]
+  directory = "netlify/functions"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# The browser calls /api/ride; Netlify runs the function.
+[[redirects]]
+  from = "/api/ride"
+  to = "/.netlify/functions/ride"
+  status = 200
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

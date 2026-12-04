@@ -1,0 +1,205 @@
+/* Design tokens, reset, typography and the small reusable pieces (pills, chips, reveal-on-scroll). */
+
+:root {
+  --yel: #eee05a;
+  --cream: #f1f1e0;
+  --blue: #98cdea;
+  --org: #f8ac40;
+  --red: #f0603a;
+  --ink: #2a4862;
+  --hd: "Archivo","Arial Narrow",Impact,sans-serif;
+  --bd: Helvetica,Arial,sans-serif;
+  --r: 28px;
+  --sh: 5px 7px 0 #0002;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  scroll-padding-top: 84px;
+}
+
+body {
+  margin: 0;
+  background: var(--cream);
+  color: var(--ink);
+  font: 15px/1.55 var(--bd);
+  overflow-x: hidden;
+  padding-bottom: env(safe-area-inset-bottom,0);
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--hd);
+  font-weight: 900;
+  font-stretch: 75%;
+  letter-spacing: -.02em;
+  line-height: .9;
+  margin: 0;
+}
+
+a {
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+:focus-visible {
+  outline: 3px solid #000;
+  outline-offset: 3px;
+}
+
+[hidden] {
+  display: none!important;
+}
+
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+}
+
+.skip {
+  position: absolute;
+  left: -999px;
+  top: 8px;
+  background: #000;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  z-index: 99;
+}
+
+.skip:focus {
+  left: 8px;
+}
+
+#bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0;
+  background: var(--red);
+  z-index: 60;
+}
+
+.pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--blue);
+  color: #000;
+  border: 1px solid #000;
+  border-radius: 99px;
+  padding: 9px 20px;
+  font-size: 14px;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .2s,background .2s;
+}
+
+.pill:hover {
+  transform: translateY(-2px);
+}
+
+.pill.y {
+  background: var(--yel);
+}
+
+.pill.k {
+  background: #000;
+  color: #fff;
+}
+
+.pill.c {
+  background: transparent;
+}
+
+.pill b {
+  background: #000;
+  color: #fff;
+  border-radius: 99px;
+  min-width: 22px;
+  padding: 0 6px;
+  text-align: center;
+  font-size: 12px;
+}
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.chips button,
+.chips label span {
+  display: inline-block;
+  border: 1px solid #000;
+  border-radius: 99px;
+  padding: 5px 16px;
+  font-size: 13px;
+  background: var(--cream);
+  cursor: pointer;
+  transition: background .2s;
+}
+
+.chips button:hover,
+.chips label span:hover {
+  background: var(--org);
+}
+
+.chips button[aria-pressed=true],
+.chips input:checked+span {
+  background: #000;
+  color: #fff;
+}
+
+.chips button small {
+  opacity: .6;
+  margin-left: 4px;
+}
+
+.chips input {
+  position: absolute;
+  opacity: 0;
+}
+
+.chips input:focus-visible+span {
+  outline: 3px solid #000;
+  outline-offset: 2px;
+}
+
+.rv {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity .6s,transform .6s;
+}
+
+.rv.on {
+  opacity: 1;
+  transform: none;
+}
+
+.chips.big span {
+  font-size: 15px;
+  padding: 7px 18px;
+  cursor: default;
+}

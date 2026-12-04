@@ -1,0 +1,402 @@
+/* About page only: intro, founder, crew, how-we-work accordion. */
+
+.ab-hero {
+  padding-bottom: 70px;
+}
+
+.ab-hero h1 {
+  font-size: clamp(46px,8.4vw,120px);
+  line-height: .9;
+  max-width: 1000px;
+}
+
+.ab-hero .btns {
+  margin-top: 30px;
+}
+
+.kick {
+  display: block;
+  font-size: 12px;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  margin-bottom: 12px;
+}
+
+.two {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: clamp(24px,5vw,70px);
+  align-items: start;
+}
+
+.big-p {
+  font: 900 clamp(26px,3.4vw,44px)/1.02 var(--hd);
+  font-stretch: 75%;
+  letter-spacing: -.01em;
+  margin: 0;
+}
+
+.nums {
+  display: flex;
+  gap: 34px;
+  flex-wrap: wrap;
+  margin-top: 26px;
+}
+
+.nums b {
+  display: block;
+  font: 900 clamp(48px,6vw,84px)/1 var(--hd);
+  font-stretch: 75%;
+}
+
+.bts {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: 12px;
+}
+
+.bts img {
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  max-height: 460px;
+  object-fit: cover;
+  border: 1px solid #000;
+  border-radius: 24px;
+  background: var(--c);
+  transition: transform .35s;
+}
+
+.bts img:hover {
+  transform: rotate(-1.2deg) scale(1.02);
+}
+
+.fnd {
+  display: grid;
+  grid-template-columns: minmax(260px,.85fr) 1.15fr;
+  gap: clamp(28px,6vw,80px);
+  align-items: center;
+}
+
+.fph {
+  margin: 0;
+  position: relative;
+  transform: rotate(-3deg);
+  transition: transform .4s;
+}
+
+.fph:hover {
+  transform: rotate(0) scale(1.02);
+}
+
+.fph img {
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 1px solid #000;
+  border-radius: 32px;
+  box-shadow: 8px 10px 0 #0003;
+  background: var(--org);
+  display: block;
+}
+
+.fph figcaption {
+  position: absolute;
+  left: -10px;
+  bottom: -14px;
+  background: var(--cream);
+  border: 1px solid #000;
+  border-radius: 18px;
+  padding: 10px 18px;
+  box-shadow: 4px 5px 0 #0003;
+}
+
+.fph figcaption b {
+  display: block;
+  font: 900 24px/1 var(--hd);
+  font-stretch: 75%;
+}
+
+.fph figcaption span {
+  font-size: 12px;
+}
+
+.fcopy h2 {
+  font-size: clamp(54px,8vw,110px);
+  margin-bottom: 18px;
+}
+
+.fcopy blockquote {
+  margin: 0 0 6px;
+  font: italic 900 clamp(22px,2.6vw,32px)/1.1 var(--hd);
+  font-stretch: 75%;
+  border-left: 5px solid var(--ink);
+  padding-left: 18px;
+}
+
+.h3.sm {
+  font-size: 30px;
+  margin: 24px 0 12px;
+}
+
+.prin {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  counter-reset: p;
+}
+
+.prin li {
+  counter-increment: p;
+  position: relative;
+  border: 1px solid #000;
+  border-radius: 22px;
+  background: var(--cream);
+  padding: 16px 18px 16px 52px;
+  transition: transform .25s,background .25s;
+}
+
+.prin li::before {
+  content: counter(p);
+  position: absolute;
+  left: 16px;
+  top: 14px;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #000;
+  color: var(--yel);
+  display: grid;
+  place-items: center;
+  font-size: 12px;
+}
+
+.prin li:hover {
+  transform: translateY(-4px) rotate(-.6deg);
+  background: var(--blue);
+}
+
+.prin b {
+  display: block;
+  font: 900 20px/1 var(--hd);
+  font-stretch: 75%;
+  margin-bottom: 6px;
+}
+
+.prin span {
+  font-size: 13px;
+  line-height: 1.4;
+  display: block;
+}
+
+.src {
+  font-size: 12px;
+  margin: 14px 0 0;
+  opacity: .8;
+}
+
+.crew {
+  list-style: none;
+  margin: 20px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill,minmax(210px,1fr));
+  gap: 14px;
+}
+
+.mem {
+  border: 1px solid #000;
+  border-radius: 28px;
+  background: #fff;
+  padding: 22px 16px 20px;
+  text-align: center;
+  display: grid;
+  justify-items: center;
+  gap: 10px;
+  transition: transform .3s,background .3s;
+  animation: pop .4s both;
+}
+
+.mem:hover {
+  transform: translateY(-8px) rotate(-1deg);
+  background: var(--yel);
+}
+
+.mem .pa {
+  width: 116px;
+  height: 116px;
+  border-radius: 50%;
+  border: 2px solid #000;
+  overflow: hidden;
+  background: var(--c,var(--blue));
+  display: grid;
+  place-items: center;
+  font: 900 40px var(--hd);
+  font-stretch: 75%;
+  transition: transform .35s;
+}
+
+.mem:hover .pa {
+  transform: scale(1.07) rotate(3deg);
+}
+
+.mem .pa img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.mem b {
+  font: 900 24px/1 var(--hd);
+  font-stretch: 75%;
+}
+
+.mem p {
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.35;
+  min-height: 2.7em;
+}
+
+.mem small {
+  border: 1px solid #000;
+  border-radius: 99px;
+  padding: 1px 12px;
+  font-size: 11px;
+  background: var(--cream);
+}
+
+.cta {
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: clamp(46px,8vw,110px);
+  margin-bottom: 24px;
+}
+
+.cta .btns {
+  justify-content: center;
+}
+
+.mt {
+  margin: 18px 0 0;
+  max-width: 460px;
+}
+
+@media (max-width:900px) {
+  .two,
+  .fnd {
+    grid-template-columns: 1fr;
+  }
+  .prin {
+    grid-template-columns: 1fr;
+  }
+  .bts {
+    grid-template-columns: 1fr 1fr;
+  }
+  .bts img:first-child {
+    grid-column: 1/-1;
+  }
+  .fph {
+    max-width: 420px;
+  }
+}
+
+@media (max-width:760px) {
+  .crew {
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .mem {
+    padding: 16px 10px;
+  }
+  .mem .pa {
+    width: 92px;
+    height: 92px;
+  }
+  .mem b {
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .fph {
+    transform: none;
+  }
+  .mem {
+    animation: none;
+  }
+}
+
+.steps {
+  display: grid;
+  gap: 10px;
+}
+
+details {
+  border: 1px solid #000;
+  border-radius: 22px;
+  background: #fff;
+  padding: 0 22px;
+  transition: background .2s;
+}
+
+details[open] {
+  background: var(--yel);
+}
+
+summary {
+  list-style: none;
+  cursor: pointer;
+  font: 900 28px/1 var(--hd);
+  font-stretch: 75%;
+  padding: 18px 0;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+summary::-webkit-details-marker {
+  display: none;
+}
+
+summary i {
+  font: 13px var(--bd);
+  font-style: normal;
+}
+
+summary::after {
+  content: "+";
+  margin-left: auto;
+  font: 400 28px var(--bd);
+}
+
+details[open] summary::after {
+  content: "–";
+}
+
+details p {
+  margin: 0 0 8px;
+  max-width: 520px;
+}
+
+details a {
+  display: inline-block;
+  margin-bottom: 18px;
+  font-size: 14px;
+}
+
+@media (max-width:760px) {
+  summary {
+    font-size: 24px;
+  }
+}
+
+/* Space between the heading and the accordion. */
+.steps {
+  margin-top: 26px;
+}

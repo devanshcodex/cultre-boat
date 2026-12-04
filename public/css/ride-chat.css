@@ -1,0 +1,258 @@
+/* Ride chat widget. */
+
+#ride {
+  position: fixed;
+  right: max(14px,env(safe-area-inset-right,0));
+  bottom: calc(14px + env(safe-area-inset-bottom,0));
+  z-index: 40;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+#fab {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: var(--yel);
+  border: 1px solid #000;
+  border-radius: 99px;
+  padding: 4px 16px 4px 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 14px;
+  color: #000;
+  box-shadow: 4px 6px 0 #0003;
+}
+
+#fab svg {
+  width: 46px;
+  height: 36px;
+}
+
+.bob {
+  transform-origin: 50px 60px;
+  animation: bob 2.6s ease-in-out infinite;
+}
+
+@keyframes bob {
+  50% {
+    transform: translateY(-3px) rotate(-4deg);
+  }
+}
+
+.pn {
+  display: none;
+  width: min(320px,calc(100vw - 28px));
+  background: var(--cream);
+  border: 1px solid #000;
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 6px 8px 0 #0003;
+}
+
+.pn.open {
+  display: block;
+}
+
+.ms {
+  padding: 14px;
+  max-height: 240px;
+  overflow: auto;
+  display: grid;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.ms p {
+  margin: 0;
+  padding: 8px 12px;
+  border-radius: 14px;
+  max-width: 88%;
+}
+
+.bt {
+  background: #fff;
+  border: 1px solid #0003;
+}
+
+.me {
+  background: var(--ink);
+  color: #fff;
+  justify-self: end;
+}
+
+.qr {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 0 14px 14px;
+}
+
+.qr button {
+  font-size: 12px;
+  border: 1px solid #000;
+  border-radius: 99px;
+  padding: 5px 12px;
+  background: var(--blue);
+  cursor: pointer;
+}
+
+.pn {
+  width: min(350px,calc(100vw - 28px));
+}
+
+.pnh {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--yel);
+  padding: 10px 12px 10px 16px;
+  border-bottom: 1px solid #000;
+}
+
+.pnh h3 {
+  font-size: 26px;
+}
+
+.pnh .x {
+  width: 30px;
+  height: 30px;
+  font-size: 13px;
+}
+
+.pnh .x:first-of-type {
+  margin-left: auto;
+}
+
+.bdg {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  background: #000;
+  color: var(--yel);
+  border-radius: 99px;
+  padding: 2px 9px;
+}
+
+.bdg.ai::before {
+  content: "✦ ";
+}
+
+.ms {
+  max-height: 290px;
+  min-height: 120px;
+  scroll-behavior: smooth;
+}
+
+.ms .act {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.ms .act button {
+  border: 1px solid #000;
+  border-radius: 99px;
+  background: var(--yel);
+  padding: 5px 12px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #000;
+}
+
+.ms .act button:hover {
+  background: var(--org);
+}
+
+.ms .dots {
+  display: flex;
+  gap: 4px;
+  padding: 11px 14px;
+}
+
+.ms .dots i {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--ink);
+  opacity: .35;
+  animation: dt 1s infinite;
+}
+
+.ms .dots i:nth-child(2) {
+  animation-delay: .15s;
+}
+
+.ms .dots i:nth-child(3) {
+  animation-delay: .3s;
+}
+
+@keyframes dt {
+  50% {
+    opacity: 1;
+    transform: translateY(-3px);
+  }
+}
+
+.ms .bt,
+.ms .me {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.cin {
+  display: flex;
+  gap: 6px;
+  padding: 0 12px 10px;
+}
+
+.cin input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #000;
+  border-radius: 99px;
+  padding: 9px 14px;
+  font: 13px var(--bd);
+  background: #fff;
+  color: #000;
+}
+
+.cin button {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid #000;
+  background: #000;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.cin button:disabled {
+  opacity: .4;
+  cursor: wait;
+}
+
+.cnote {
+  margin: 0;
+  padding: 0 14px 10px;
+  font-size: 10px;
+  opacity: .7;
+  line-height: 1.35;
+}
+
+.cnote:empty {
+  display: none;
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .ms .dots i {
+    animation: none;
+  }
+  .ms {
+    scroll-behavior: auto;
+  }
+}

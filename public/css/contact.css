@@ -1,0 +1,106 @@
+/* Contact form and office details. */
+
+.ct {
+  display: grid;
+  grid-template-columns: 1.25fr 1fr;
+  gap: 40px;
+  align-items: start;
+}
+
+.cf {
+  display: grid;
+  gap: 14px;
+}
+
+.cf label,
+.cf legend {
+  font-size: 12px;
+  display: grid;
+  gap: 4px;
+}
+
+.cf fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+.cf legend {
+  padding: 0 0 6px;
+}
+
+.cf input:not([type=checkbox]),
+.cf textarea {
+  width: 100%;
+  border: 1px solid #000;
+  border-radius: 14px;
+  padding: 12px;
+  font: 15px var(--bd);
+  background: #fff;
+  color: #000;
+}
+
+.cf .err {
+  border-color: var(--red)!important;
+  box-shadow: 0 0 0 3px #f0603a44;
+}
+
+.cf .chips label {
+  display: inline-block;
+}
+
+.cf button[type=submit] {
+  justify-self: start;
+}
+
+.mini {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  align-items: center;
+  font-size: 12px;
+}
+
+.mini:empty {
+  display: none;
+}
+
+.mini img {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1px solid #000;
+}
+
+.done {
+  border: 1px solid #000;
+  border-radius: 20px;
+  background: var(--yel);
+  padding: 18px;
+}
+
+.done textarea {
+  width: 100%;
+  margin: 10px 0;
+  border: 1px solid #000;
+  border-radius: 12px;
+  padding: 10px;
+  font: 13px var(--bd);
+  min-height: 130px;
+}
+
+.side h3 {
+  font-size: 34px;
+  margin-bottom: 8px;
+}
+
+.side p {
+  margin: 0 0 16px;
+}
+
+.note {
+  font-size: 13px;
+  margin-top: 20px!important;
+  opacity: .8;
+}

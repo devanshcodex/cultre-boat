@@ -1,0 +1,182 @@
+/* Tablet, phone, reduced-motion and print adjustments. Loaded last so it can override. */
+
+@media (max-width:1000px) {
+  #nv {
+    gap: 16px;
+  }
+  .hd-r .cta {
+    display: none;
+  }
+}
+
+@media (max-width:900px) {
+  .hg,
+  .ct {
+    grid-template-columns: 1fr;
+  }
+  .pics {
+    height: 340px;
+  }
+  .stats ul {
+    grid-template-columns: 1fr 1fr;
+  }
+  .igp {
+    flex-direction: column;
+    text-align: center;
+  }
+  .igr,
+  .igs {
+    justify-content: center;
+  }
+  .head {
+    align-items: flex-start;
+  }
+}
+
+@media (max-width:760px) {
+  header {
+    padding-inline: 14px;
+  }
+  #menu {
+    display: inline-flex;
+  }
+  #nv {
+    display: none;
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 100%;
+    background: var(--yel);
+    border-bottom: 1px solid #000;
+    flex-direction: column;
+    gap: 6px;
+    padding: 14px 20px 22px;
+    font-size: 20px;
+  }
+  #nv.open {
+    display: flex;
+  }
+  .wm {
+    font-size: 23px;
+  }
+  .mark img {
+    height: 18px;
+  }
+  #mbBtn {
+    padding: 8px 12px;
+  }
+  #mbBtn .lbl {
+    display: none;
+  }
+  .hd-r {
+    gap: 6px;
+  }
+  .mark {
+    padding: 6px 8px;
+    gap: 4px;
+  }
+  .sec {
+    padding: 54px 16px;
+  }
+  .hero {
+    padding: 26px 12px 40px;
+  }
+  .igf {
+    border-inline: 0;
+    height: min(80vh,760px);
+  }
+  .igg {
+    gap: 2px;
+  }
+  .av {
+    --s: 84px;
+  }
+  .ph .av {
+    --s: 32px;
+  }
+  .igs {
+    gap: 18px;
+  }
+  .igt {
+    gap: 36px;
+  }
+  .tile .ov {
+    display: none;
+  }
+  .rc {
+    flex-basis: 70vw;
+  }
+  .stage {
+    inset: 56px 0 76px;
+  }
+  .nav {
+    top: auto;
+    bottom: 70px;
+    transform: none;
+  }
+  .lbt button {
+    padding: 6px 10px;
+  }
+  #fab {
+    padding-right: 12px;
+  }
+}
+
+@media (max-width:420px) {
+  .stats ul {
+    gap: 12px;
+  }
+  .pill {
+    padding: 8px 16px;
+  }
+}
+
+@media (hover:none) {
+  .pics {
+    --mx: 0!important;
+    --my: 0!important;
+  }
+  .tile:hover img,
+  .rc:hover {
+    transform: none;
+  }
+}
+
+@media (prefers-reduced-motion:reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .band div,
+  .kw span,
+  .lt,
+  .bob {
+    animation: none;
+  }
+  .rv {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .tile,
+  .burst.go {
+    animation: none;
+  }
+  .drawer,
+  .pics img,
+  #toast {
+    transition: none;
+  }
+  .igf {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  header,
+  #ride,
+  #up,
+  #mb,
+  .band {
+    display: none;
+  }
+}

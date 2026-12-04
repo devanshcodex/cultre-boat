@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#2a4862">
+<title>Cultre Boat | Creative Studio for Brand Strategy &amp; Digital Creation</title>
+<meta name="description" content="Everybody loves a good story. Cultre Boat is a Delhi creative studio specialising in brand strategy, design, communication, marketing and digital creation.">
+<link rel="icon" href="assets/brand/first_icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/work-feed.css">
+<link rel="stylesheet" href="css/recent-clients.css">
+<link rel="stylesheet" href="css/contact.css">
+<link rel="stylesheet" href="css/moodboard.css">
+<link rel="stylesheet" href="css/lightbox.css">
+<link rel="stylesheet" href="css/ride-chat.css">
+<link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+<a class="skip" href="#work">Skip to work</a>
+<div id="bar" aria-hidden="true"></div>
+
+<header id="hd">
+  <a class="brand" href="#top" aria-label="Cultre Boat, home">
+    <span class="mark"><img src="assets/brand/first_icon.png" alt=""><img src="assets/brand/second_icon.png" alt=""><img src="assets/brand/last_icon.png" alt=""></span>
+    <span class="wm">Cultre Boat</span>
+  </a>
+  <nav id="nv" aria-label="Main">
+    <a href="#work/Design">Design</a>
+    <a href="#work/Communication">Communication</a>
+    <a href="#clients" data-nav="clients">Marketing</a>
+    <a href="about.html">About</a>
+    
+    <a href="#contact" data-nav="contact">Contact</a>
+  </nav>
+  <div class="hd-r">
+    <button class="pill" id="mbBtn" aria-controls="mb" aria-expanded="false">♥ <span class="lbl">Moodboard</span> <b id="mbN">0</b></button>
+    <a class="pill y cta" href="#contact">Let’s Talk →</a>
+    <button class="pill k" id="menu" aria-expanded="false" aria-controls="nv">Menu</button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="grid hero">
+    <div class="panel">
+      <div class="kw" id="kw" aria-hidden="true"></div>
+      <div class="hg">
+        <div>
+          <p class="eyebrow">Design · Communication · Marketing</p>
+          <h1>Build<br>Every<mark>story.</mark></h1>
+          <p class="lead">Everybody loves a good story. We love to build them. We’re a creative studio that specialises in brand strategy and digital creation, so your brand can show up, stand out and be remembered.</p>
+          <div class="btns">
+            <a class="pill y" href="#contact">Start a Project →</a>
+            <a class="pill c" href="#work">Explore the work ↓</a>
+            <a class="pill c" href="#recent">Recent work &amp; paps</a>
+          </div>
+        </div>
+        <div class="pics" id="pics" aria-hidden="true">
+          <img src="assets/img/thumb/traditional_fashion_design.webp" alt="">
+          <img src="assets/img/thumb/vamika.webp" alt="">
+          <img src="assets/img/thumb/gurorganic_campaign.webp" alt="">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="band" aria-hidden="true"><div>Everybody Loves a Good Story ★ We Love to Build Them ★ Everybody Loves a Good Story ★ We Love to Build Them ★ Everybody Loves a Good Story ★ We Love to Build Them ★ Everybody Loves a Good Story ★ We Love to Build Them ★ </div></div>
+
+  <section class="stats" aria-label="Key figures">
+    <ul>
+      <li><b data-count="10" data-plus>10+</b>Years</li>
+      <li><b data-count="50" data-plus>50+</b>Brands served</li>
+      <li><b data-count="3">3</b>Disciplines: design, communication, marketing</li>
+      <li><b data-count="7">7</b>Categories, fashion to food</li>
+      <li><b data-count="75">75</b>Projects in the gallery</li>
+    </ul>
+  </section>
+
+  <!-- WORK: Instagram-style viewer -->
+  <section class="sec" id="work">
+    <div class="wrap">
+      <div class="head rv"><h2>Our Work</h2><p class="sub">Scroll the feed like Instagram. Double-tap a post (or tap ♡) to save it to your moodboard and send it with your brief.</p></div>
+      <div class="ig rv">
+        <div class="igp">
+          <span class="ring"><span class="av"><img src="assets/brand/first_icon.png" alt=""></span></span>
+          <div class="igi">
+            <div class="igr"><h3>cultreboat</h3><a class="igb" href="https://www.instagram.com/cultreboat/">Follow</a><a class="igb" href="#contact">Message</a></div>
+            <ul class="igs"><li><b id="igN">70</b> posts</li><li><b>3</b> disciplines</li><li><b>50+</b> brands</li></ul>
+            <p class="igbio"><b>Cultre Boat</b><br>Creative studio · Delhi, India<br>Everybody loves a good story. We love to build them.<br><a href="https://www.cultreboat.com">cultreboat.com</a></p>
+          </div>
+        </div>
+        <div class="igh" id="igh" role="tablist" aria-label="Highlights"></div>
+        <div class="igt" role="tablist" aria-label="View">
+          <button id="tGrid" role="tab" aria-selected="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg>Grid</button>
+          <button id="tFeed" role="tab" aria-selected="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v7H4zM4 14h16v6H4z"/></svg>Feed</button>
+        </div>
+        <div class="igg" id="igg"></div>
+        <div class="igf" id="feed" hidden><div class="igtop">Posts</div><div id="fbody"></div><div id="fsent" class="fsent">Loading…</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- RECENT WORK & PAPS -->
+  <section class="sec yel" id="recent">
+    <div class="wrap">
+      <div class="head rv"><h2>Recent Work &amp; Paps</h2>
+        <div class="arrows"><p class="sub">Hover and it flows right →</p><button class="pill" id="pPrev" aria-label="Previous">←</button><button class="pill" id="pNext" aria-label="Next">→</button></div></div>
+      <div class="car rv" id="car" tabindex="0" aria-label="Recent collaborations and press"></div>
+    </div>
+  </section>
+
+  <!-- CLIENTS -->
+  <section class="sec" id="clients">
+    <div class="wrap">
+      <div class="head rv"><h2>Brands We’ve Built Stories For</h2><p class="sub">Fashion, accessories, lifestyle, beauty, food, decor/home and creators.</p></div>
+      <div class="logos" aria-label="Client logos"><div class="lt" id="lt"></div><div class="lt rev" id="lt2"></div></div>
+      <p class="names" id="names"></p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="sec" id="contact">
+    <div class="wrap">
+      <div class="head rv"><h2>Tell Us About Your Project</h2><p class="sub">Find out how we can help your business grow. Delhi, India.</p></div>
+      <div class="ct rv">
+        <form id="f" class="cf" novalidate>
+          <label>Name<input name="name" required autocomplete="name"></label>
+          <label>Email<input name="email" type="email" required autocomplete="email"></label>
+          <label>Contact number<input name="phone" type="tel" autocomplete="tel"></label>
+          <fieldset><legend>What do you need?</legend>
+            <div class="chips" id="needs"><label><input type="checkbox" value="Design"><span>Design</span></label><label><input type="checkbox" value="Communication"><span>Communication</span></label><label><input type="checkbox" value="Marketing"><span>Marketing</span></label><label><input type="checkbox" value="Brand strategy"><span>Brand strategy</span></label></div></fieldset>
+          <label>Describe your project<textarea name="msg" rows="5" required></textarea></label>
+          <div class="mini" id="fm"></div>
+          <button class="pill k" type="submit">Submit</button>
+          <div id="done" class="done" hidden role="status"></div>
+        </form>
+        <aside class="side">
+          <h3>Our Office</h3><p>Delhi, India</p>
+          <div class="btns"><a class="pill" href="https://www.facebook.com/CultreBoat/">Facebook ↗</a><a class="pill" href="https://www.instagram.com/cultreboat/">Instagram ↗</a><a class="pill" href="https://www.linkedin.com/company/cultre-boat">LinkedIn ↗</a></div>
+          <p class="note">Tip: save pieces you like in the gallery (♥) and they’ll be attached to your brief automatically.</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <p>© Cultre Boat · Creative studio · Delhi, India</p>
+</footer>
+
+<!-- Moodboard drawer -->
+<aside id="mb" class="drawer" aria-label="Moodboard" aria-hidden="true">
+  <div class="dh"><h3>Moodboard</h3><button class="x" id="mbX" aria-label="Close moodboard">✕</button></div>
+  <div id="mbList" class="dl"></div>
+  <div class="df"><button class="pill" id="mbClr">Clear</button><a class="pill y" href="#contact" id="mbGo">Add to my brief →</a></div>
+</aside>
+
+<!-- Lightbox -->
+<dialog id="lb" aria-label="Image viewer">
+  <div class="lbt"><span id="lbN"></span>
+    <div><button id="lbSave" aria-pressed="false">♥ Save</button><button id="lbShare">Copy link</button><button id="lbZoom" aria-pressed="false">Zoom</button><button id="lbX" aria-label="Close">✕</button></div></div>
+  <div class="stage" id="stage"><img id="lbImg" alt=""></div>
+  <button class="nav p" id="lbP" aria-label="Previous">‹</button><button class="nav n" id="lbN2" aria-label="Next">›</button>
+  <p class="cap"><b id="lbT"></b> <span id="lbC"></span></p>
+</dialog>
+
+<!-- Ride chat -->
+<aside id="ride" aria-label="Ride chat">
+  <div id="pn" class="pn" role="dialog" aria-label="Ride chat">
+    <div class="pnh"><h3>Ride</h3><span class="bdg" id="bdg">Quick answers</span><button class="x" id="pnClr" aria-label="Clear chat" title="Clear chat">↺</button><button class="x" id="pnX" aria-label="Close chat">✕</button></div>
+    <div id="ms" class="ms" aria-live="polite"></div>
+    <div id="qr" class="qr"></div>
+    <form id="cf" class="cin" autocomplete="off"><label class="sr" for="ci">Ask Ride</label><input id="ci" maxlength="400" placeholder="Ask about our work, team or services…"><button id="csend" aria-label="Send">➤</button></form>
+    <p class="cnote" id="cnote"></p>
+  </div>
+  <button id="fab" aria-expanded="false" aria-controls="pn">
+    <svg viewBox="0 0 100 80" aria-hidden="true"><g class="bob"><path d="M50 8L50 46L22 46Z" fill="#fff" stroke="#2a4862" stroke-width="2.5" stroke-linejoin="round"/><path d="M54 14L54 46L80 46Z" fill="#f0603a" stroke="#2a4862" stroke-width="2.5" stroke-linejoin="round"/><path d="M12 50H88L78 64H24Z" fill="#2a4862"/></g><path d="M4 70q8-8 16 0t16 0 16 0 16 0 16 0 16 0" fill="none" stroke="#2a4862" stroke-width="3" stroke-linecap="round"/></svg>Talk to Ride</button>
+</aside>
+<button id="up" aria-label="Back to top" hidden>↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

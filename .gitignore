@@ -1,0 +1,16 @@
+# secrets and local files
+.env
+.env.*
+!.env.example
+
+# dependencies and tooling
+node_modules/
+.netlify/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+.env
+node_modules/
