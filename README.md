@@ -1,76 +1,290 @@
-# Cultre Boat website
+# 🚀 Cultre Boat
 
-A fast, hand-built website for Cultre Boat, a creative studio in Delhi.
-Plain HTML, CSS and JavaScript (no framework, no build step), plus one small
-serverless function that powers **Ride**, the AI chat assistant.
+### Everybody loves a good story, and we love to build them.
 
-## Project structure
+\<p align="center">   A creative studio experience for Design, Communication & Marketing. \</p>
 
-```
+\<p align="center">   \<img src="[https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge\&logo=html5\&logoColor=white)" alt="HTML5" />   \<img src="[https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge\&logo=css3\&logoColor=white)" alt="CSS3" />   \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript" />   \<img src="[https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white](https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge\&logo=netlify\&logoColor=white)" alt="Netlify" /> \</p>
+
+---
+
+## 📖 About The Project
+
+**Cultre Boat** is a creative studio website based in Delhi, India, designed to bring ideas, storytelling, creativity, and digital experiences together.
+
+The website represents the studio's creative identity through a modern, interactive, and visually engaging experience.
+
+Built using HTML, CSS, and Vanilla JavaScript, the project focuses on clean architecture, responsive layouts, engaging interactions, and a distinctive visual identity.
+
+It also features **Ride**, an AI-powered conversational assistant that allows visitors to interact with the studio.
+
+## 📸 Website Screenshots
+
+Explore the visual experience of Cultre Boat.
+
+### 🏠 Homepage
+
+
+
+### 👥 About Us
+
+
+
+---
+
+## ✨ Key Features
+
+- **Modern UI/UX:** Unique visual identity with bold typography, creative layouts, and interactive elements.
+- **Responsive Design:** Optimized experience across desktop, tablet, and mobile devices.
+- **Creative Portfolio:** Showcase projects and creative work through an Instagram-inspired portfolio.
+- **Interactive Lightbox:** View portfolio images in an expanded image viewer.
+- **Moodboard:** Save and revisit creative inspiration through an interactive moodboard.
+- **Ride AI Assistant:** AI-powered conversational assistant for engaging with website visitors.
+- **About Section:** Dedicated sections introducing the founder and creative team.
+- **Client Collaborations:** Showcase recent projects and collaborations.
+- **Instagram Integration:** Display Instagram reels and creative content.
+- **Contact Section:** Make it easy for visitors to connect and start a project.
+- **Performance Focused:** Lightweight frontend architecture and optimized visual assets.
+
+## 🛠️ Tech Stack
+
+| Technology         | Purpose                                |
+| ------------------ | -------------------------------------- |
+| HTML5              | Website structure                      |
+| CSS3               | Styling, layouts and responsive design |
+| Vanilla JavaScript | Interactive functionality              |
+| Node.js            | Development environment and testing    |
+| Netlify Functions  | Serverless backend                     |
+| Anthropic API      | AI-powered Ride assistant              |
+| Netlify            | Hosting and deployment                 |
+| Git & GitHub       | Version control                        |
+
+## 📂 Project Structure
+
+```text
 cultre-boat/
-├─ public/                    everything the browser loads (this is what gets published)
-│  ├─ index.html              home page
-│  ├─ about.html              about page: story, founder, crew
-│  ├─ css/
-│  │  ├─ base.css             colours, fonts, buttons, small shared pieces
-│  │  ├─ layout.css           header, hero, sections, footer
-│  │  ├─ work-feed.css        the Instagram-style Our Work viewer
-│  │  ├─ recent-clients.css   Recent Work & Paps strip, client logos
-│  │  ├─ contact.css          contact form
-│  │  ├─ moodboard.css        saved-pieces drawer
-│  │  ├─ lightbox.css         full-size image viewer
-│  │  ├─ ride-chat.css        chat widget
-│  │  ├─ about.css            about page only
-│  │  └─ responsive.css       tablet / phone / reduced motion / print
-│  ├─ js/
-│  │  ├─ main.js              home page entry: starts each feature
-│  │  ├─ about.js             about page entry
-│  │  ├─ config.js            the few settings you may change
-│  │  ├─ store.js             the combined list of work items
-│  │  ├─ data/                content you edit: work.js, recent.js, reels.js, team.js
-│  │  ├─ features/            one file per feature (work, lightbox, moodboard, ride ...)
-│  │  └─ lib/dom.js           tiny helpers
-│  └─ assets/                 images (optimised WebP), logos, team photos
-├─ netlify/
-│  ├─ functions/ride.js       the serverless endpoint  (/api/ride)
-│  └─ lib/                    Ride's prompt and the Claude API call (+ a test)
-├─ docs/SETUP.md             step-by-step: API key, GitHub, Netlify
-├─ netlify.toml               Netlify settings
-├─ .env.example               template for your API key (copy to .env)
-└─ package.json
+│
+├── docs/
+│   └── SETUP.md
+│
+├── netlify/
+│   ├── functions/
+│   │   └── ride.js
+│   └── lib/
+│       ├── ride-prompt.js
+│       └── ride-chat.test.js
+│
+├── public/
+│   ├── index.html
+│   ├── about.html
+│   ├── css/
+│   ├── js/
+│   │   ├── main.js
+│   │   ├── about.js
+│   │   ├── config.js
+│   │   ├── store.js
+│   │   ├── data/
+│   │   ├── features/
+│   │   └── lib/
+│   └── assets/
+│
+├── screenshots/
+│   ├── homepage.png
+│   └── about.png
+│
+├── netlify.toml
+├── package.json
+├── package-lock.json
+├── .env.example
+└── README.md
 ```
 
-## Run it on your computer
+## ⚙️ Getting Started
 
-You need [Node.js](https://nodejs.org) (version 18 or newer).
+Follow these steps to run Cultre Boat locally.
+
+### Prerequisites
+
+Make sure you have installed:
+
+- [Node.js](https://nodejs.org/)
+- npm
+- [Git](https://git-scm.com/)
+- [Netlify CLI](https://docs.netlify.com/cli/get-started/)
+
+### 1. Clone the Repository
 
 ```bash
-npm install -g netlify-cli      # once
-copy .env.example .env          # Windows  (Mac/Linux: cp .env.example .env)
-# open .env and paste your key after openrouter_API_KEY=
-netlify dev                     # opens http://localhost:8888 with Ride working
+git clone https://github.com/devanshcodex/cultre-boat.git
 ```
 
-The JavaScript uses ES modules, so open the site through a server (like the command above),
-not by double-clicking `index.html`.
+### 2. Navigate to the Project Directory
 
-## Everyday edits
+```bash
+cd cultre-boat
+```
 
-| I want to...                         | Edit                                             |
-| ------------------------------------ | ------------------------------------------------ |
-| Add / rename work pieces             | `public/js/data/work.js`                         |
-| Add an Instagram reel                | `public/js/data/reels.js` (paste the reel code)  |
-| Add a collab to Recent Work & Paps   | `public/js/data/recent.js`                       |
-| Change team members, roles, photos   | `public/js/data/team.js`                         |
-| Add Sanya's own quote                | `founder.quote` in `public/js/data/team.js`      |
-| Change what Ride knows               | `FACTS` in `netlify/lib/ride-prompt.js`          |
-| Make the contact form send emails    | `formEndpoint` in `public/js/config.js`          |
-| Change colours / fonts               | the `:root` block in `public/css/base.css`       |
+### 3. Install Dependencies
 
-Full deployment guide: [docs/SETUP.md](docs/SETUP.md).
+```bash
+npm install
+```
 
-## Notes
+### 4. Configure Environment Variables
 
-- Photos belong to Cultre Boat and its clients; make sure you have permission to publish them.
-- Instagram reels play through Instagram's own embed, so they need an internet connection.
-- Run `npm test` to check the Ride server code (uses a fake API, costs nothing).
+Create a `.env` file in the root directory.
+
+**Windows:**
+
+```bash
+copy .env.example .env
+```
+
+**macOS / Linux:**
+
+```bash
+cp .env.example .env
+```
+
+Add your API credentials to the `.env` file:
+
+```env
+ANTHROPIC_API_KEY=your_api_key_here
+```
+
+Keep your API keys private. Never expose credentials in frontend JavaScript or commit your `.env` file to GitHub.
+
+### 5. Install Netlify CLI
+
+```bash
+npm install -g netlify-cli
+```
+
+### 6. Run the Development Server
+
+```bash
+netlify dev
+```
+
+Open the local development URL:
+
+```text
+http://localhost:8888
+```
+
+**Note:** Use Netlify CLI to run the project locally so that Netlify Functions, including the Ride assistant, work correctly.
+
+## 🧪 Testing
+
+Run the available test suite:
+
+```bash
+npm test
+```
+
+The Ride assistant tests are designed to use mocked API responses rather than paid API requests.
+
+## 🚀 Deployment
+
+Cultre Boat can be deployed using Netlify.
+
+### Deploy Using GitHub and Netlify
+
+1. Visit [Netlify](https://www.netlify.com/).
+2. Sign in or create an account.
+3. Connect your GitHub account.
+4. Select the `cultre-boat` repository.
+5. Configure the deployment settings according to your `netlify.toml` file.
+
+For a setup where the static site is served from `public` and functions are in `netlify/functions`, the settings are:
+
+| Setting             | Value                               |
+| ------------------- | ----------------------------------- |
+| Build command       | Leave empty if no build is required |
+| Publish directory   | `public`                            |
+| Functions directory | `netlify/functions`                 |
+
+6. Add your required API key under Netlify environment variables:
+
+```env
+ANTHROPIC_API_KEY=your_api_key_here
+```
+
+7. Click **Deploy Site**.
+
+Your website will be published with a Netlify URL.
+
+For additional configuration details, refer to [`docs/SETUP.md`](docs/SETUP.md).
+
+## 🎨 Customization
+
+The project is organized into separate files to make customization easier.
+
+| Customization         | Location                     |
+| --------------------- | ---------------------------- |
+| Portfolio projects    | `public/js/data/work.js`     |
+| Instagram reels       | `public/js/data/reels.js`    |
+| Recent collaborations | `public/js/data/recent.js`   |
+| Team information      | `public/js/data/team.js`     |
+| Ride AI knowledge     | `netlify/lib/ride-prompt.js` |
+| Website styling       | `public/css/`                |
+| Contact configuration | `public/js/config.js`        |
+
+## 🔐 Security
+
+- Store API credentials in environment variables.
+- Never expose private API keys in frontend code.
+- Keep `.env` excluded from version control.
+- Configure production secrets through Netlify environment variables.
+- Only use images and assets that you have permission to publish.
+
+## 🤝 Contributing
+
+Contributions, suggestions, and improvements are welcome!
+
+1. Fork the repository.
+
+2. Create a feature branch:
+
+   ```bash
+   git checkout -b feature/your-feature-name
+   ```
+
+3. Make your changes.
+
+4. Commit your changes:
+
+   ```bash
+   git commit -m "Add: your feature description"
+   ```
+
+5. Push your branch:
+
+   ```bash
+   git push origin feature/your-feature-name
+   ```
+
+6. Open a Pull Request.
+
+## 🔮 Future Improvements
+
+- Enhance AI assistant capabilities.
+- Introduce advanced portfolio filtering.
+- Add more interactive creative experiences.
+- Improve accessibility and performance.
+- Expand contact and project inquiry functionality.
+
+## 👨‍💻 Developer
+
+**Devansh**
+
+- GitHub: [@devanshcodex](https://github.com/devanshcodex)
+- Repository: [Cultre Boat](https://github.com/devanshcodex/cultre-boat)
+
+---
+
+\<p align="center">
+&#x20; \<strong>Made with creativity, passion, and code. ❤️\</strong>
+&#x20; \<br />
+&#x20; \<sub>© Cultre Boat. All rights reserved to their respective owners.\</sub>
+\</p>
